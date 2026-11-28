@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1000,
+  "structure": "umbrella",
+  "slug": "bestwebsitecreation-153",
+  "project": "web-design-services-778e5fba843fde002b59f5cb6448c6bf28e9a97a",
+  "parent_t1_ref": "bestwebsitecreation-013",
+  "node_role": "buffer",
+  "money_target": "bestwebsitecreation.com.au",
+  "primary_kw": "web design services",
+  "intended_url": "https://aumedia.neocities.org/web-design-services-778e5fba843fde002b59f5cb6448c6bf28e9a97a/",
+  "tier": "T2",
+  "writeback_nonce": "e5ba8068afc9ff2c",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/web-design-services-013/",
+      "anchor": "Web Design Services: A Practical Buyer Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
